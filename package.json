@@ -1,0 +1,26 @@
+{
+  "name": "smart-nutrition-tracker",
+  "version": "1.0.0",
+  "description": "A full-stack MERN application for tracking daily nutrition intake",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "start": "npm run dev",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "build-all": "cd frontend && npm run build"
+  },
+  "keywords": [
+    "nutrition",
+    "tracker",
+    "mern",
+    "react",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
